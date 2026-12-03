@@ -65,63 +65,10 @@ I enjoy building end-to-end application features, solving complex technical prob
 
 ---
 
-## Professional Experience
-
-### Software Engineer | DataInsight
-**May 2025 – Present**
-
-- Developing REST APIs and Python business logic using FastAPI and Pydantic.
-- Working with PostgreSQL database design, SQL queries, ORMs and database migrations.
-- Implementing authentication, authorization and role-based access control.
-- Building full-stack application features using Next.js, React and TypeScript.
-- Integrating payment systems, webhooks and third-party APIs.
-- Configuring Docker-based deployments and GitHub Actions CI/CD pipelines on AWS.
-
-### Web Developer Intern | Tackoom
-**February 2025 – April 2025**
-
-- Contributed to React and JavaScript application development.
-- Developed responsive interfaces and supported debugging and feature delivery.
-
----
-
-## Selected Professional Projects
-
-### HomeInsight AVM — Property Scoring & Recommendations
-
-**Python | FastAPI | PostgreSQL | SQLAlchemy | PostGIS | pgvector**
-
-- Contributed to an on-demand property address scoring pipeline.
-- Worked on property matching, geospatial analysis and price-based scoring.
-- Contributed to personalized property recommendations using behavioral data, vector similarity search and rule-based ranking.
-
-### HomeInsight Luxury — Website Building & Publishing Platform
-
-**Next.js | Python | FastAPI | PostgreSQL | AWS | Docker | Stripe**
-
-- Implemented static HTML generation and website publishing workflows.
-- Worked on dynamic subdomains, domain management and AWS S3 integration.
-- Developed customizable website editing features using GrapesJS.
-- Configured GitHub Actions deployment pipelines for Dockerized FastAPI and Nginx services using AWS EC2, ECR and CloudWatch.
-
-### HomeInsight Screening — Tenant Screening Platform
-
-**Next.js | TypeScript | Firebase | Stripe | TanStack Query | Zustand**
-
-- Implemented tenant screening and payment workflows.
-- Developed Stripe Checkout integrations and webhook-based payment processing.
-- Worked on application validation, document uploads, status tracking and report access.
-
-*These are professional team projects. Proprietary source code is not publicly available.*
-
----
-
 ## Areas of Interest
 
 - Backend Engineering & REST API Architecture
 - Full-Stack Web Development
-- Database Design & Query Optimization
-- Geospatial Data Processing & Recommendation Systems
 - Cloud Infrastructure & CI/CD Automation
 - Software Architecture & System Design
 
@@ -141,4 +88,3 @@ Pulchowk Engineering Campus, Institute of Engineering
 
 - [LinkedIn](https://www.linkedin.com/in/saurav-kunwar-83b23933b/)
 - [Email](mailto:sauravkunwar63@gmail.com)
-- [GitHub](https://github.com/Sauravkunwar321)
